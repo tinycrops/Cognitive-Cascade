@@ -1,0 +1,5 @@
+{
+  "name": "Cognitive Cascade",
+  "description": "An autonomous LLM-powered environment that expands a single external stimuli into a complex tree of market predictions and causal chains without external grounding.",
+  "requestFramePermissions": []
+}
